@@ -1,0 +1,25 @@
+{
+  "name": "voice-agent-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run test:proxy --silent",
+    "test:proxy": "npm run build --silent && npm run build:test --silent && node --test \"dist-test/test/openai-proxy.test.js\" \"dist-test/test/step-logger.test.js\""
+  },
+  "dependencies": {
+    "@earendil-works/chord": "1.8.0",
+    "@earendil-works/pi-ai": "1.8.0",
+    "@earendil-works/pi-durable": "1.8.0",
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
+  }
+}

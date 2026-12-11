@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+/speech-to-speech/
+/Past-Plan/
+/.codegraph/
+node_modules/
+gateway/node_modules/
+gateway/dist/
+gateway/dist-test/
+data/
+*.sqlite
+*.sqlite-*
+*.tsbuildinfo
+.DS_Store
